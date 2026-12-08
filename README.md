@@ -73,36 +73,36 @@ All the configurations can be operated with either AC or DC input.
 # LAB RECORD PAGES
 
 ## AIM, APPARATUS AND DESIGN
-![Aim, apparatus and design](01_aim_apparatus_design.jpg)
+![Aim, apparatus and design](https://raw.githubusercontent.com/SIVACHARAN-S-212225060267/AIC-LR---EXP-01/main/01_aim_apparatus_design.jpg)
 
-![Differential amplifier design](02_design_differential-amplifier.jpg)
+![Differential amplifier design](https://raw.githubusercontent.com/SIVACHARAN-S-212225060267/AIC-LR---EXP-01/main/02_design_differential-amplifier.jpg)
 
 ## PIN DIAGRAM AND CIRCUIT DIAGRAMS
-![Pin diagram, inverting and non-inverting circuits](03_pin-diagram_inverting_noninverting-circuits.jpg)
+![Pin diagram, inverting and non-inverting circuits](https://raw.githubusercontent.com/SIVACHARAN-S-212225060267/AIC-LR---EXP-01/main/03_pin-diagram_inverting_noninverting-circuits.jpg)
 
-![Differential amplifier circuit and model graphs](04_differential-circuit_model-graphs.jpg)
+![Differential amplifier circuit and model graphs](https://raw.githubusercontent.com/SIVACHARAN-S-212225060267/AIC-LR---EXP-01/main/04_differential-circuit_model-graphs.jpg)
 
 ## TABULATION
-![Tabulation](05_tabulation.jpg)
+![Tabulation](https://raw.githubusercontent.com/SIVACHARAN-S-212225060267/AIC-LR---EXP-01/main/05_tabulation.jpg)
 
 ## MODEL CALCULATION
-![Calculations](06_calculations.jpg)
+![Calculations](https://raw.githubusercontent.com/SIVACHARAN-S-212225060267/AIC-LR---EXP-01/main/06_calculations.jpg)
 
 ## GRAPHS
-![Inverting amplifier graph](07_graph_inverting-amplifier.jpg)
+![Inverting amplifier graph](https://raw.githubusercontent.com/SIVACHARAN-S-212225060267/AIC-LR---EXP-01/main/07_graph_inverting-amplifier.jpg)
 
-![Non-inverting amplifier graph](08_graph_non-inverting-amplifier.jpg)
+![Non-inverting amplifier graph](https://raw.githubusercontent.com/SIVACHARAN-S-212225060267/AIC-LR---EXP-01/main/08_graph_non-inverting-amplifier.jpg)
 
-![Differential amplifier graph](09_graph_differential-amplifier.jpg)
+![Differential amplifier graph](https://raw.githubusercontent.com/SIVACHARAN-S-212225060267/AIC-LR---EXP-01/main/09_graph_differential-amplifier.jpg)
 
 ## LT SPICE – CIRCUIT AND WAVEFORM
-![LTspice output 1](10_ltspice-output_1.jpg)
+![LTspice output 1](https://raw.githubusercontent.com/SIVACHARAN-S-212225060267/AIC-LR---EXP-01/main/10_ltspice-output_1.jpg)
 
-![LTspice output 2](11_ltspice-output_2.jpg)
+![LTspice output 2](https://raw.githubusercontent.com/SIVACHARAN-S-212225060267/AIC-LR---EXP-01/main/11_ltspice-output_2.jpg)
 
-![LTspice output 3](12_ltspice-output_3.jpg)
+![LTspice output 3](https://raw.githubusercontent.com/SIVACHARAN-S-212225060267/AIC-LR---EXP-01/main/12_ltspice-output_3.jpg)
 
 ## RESULT
-![Result](13_result.jpg)
+![Result](https://raw.githubusercontent.com/SIVACHARAN-S-212225060267/AIC-LR---EXP-01/main/13_result.jpg)
 
 Thus the inverting, non-inverting and differential amplifiers were designed and their performance was successfully tested using op-amp IC 741 and LT SPICE.
