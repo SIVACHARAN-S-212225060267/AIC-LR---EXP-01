@@ -1,5 +1,3 @@
-# AIC-LR---EXP-01
-
 # 1.Design-implement-and-simulation-of-Inverting-noninverting-and-Differential-amplifier
 
 **Name:** Sivacharan S  |  **Register No.:** 212225060267  |  **Course:** 19EC537 – Analog Integrated Circuits
